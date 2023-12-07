@@ -1,1 +1,1 @@
-SQL[SGL](SQL)
+[SQL](SQL)
