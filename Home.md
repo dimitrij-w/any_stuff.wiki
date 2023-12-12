@@ -1,2 +1,2 @@
-1. [SQL](SQL)
-2. [mySQL](222)
+1. [1. SQL](SQL)
+2. [2. mySQL](mySQL)
