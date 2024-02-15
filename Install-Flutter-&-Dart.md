@@ -6,7 +6,7 @@ https://www.youtube.com/watch?v=wFwAkfAv3Us&t=1644s&ab_channel=Programmierenlern
 
 # Contents
 
-1. [Flutter dowload](https://github.com/dimitrij-w/any_stuff/wiki/Install-Flutter-%26-Dart/_edit#flutter-dowload)
+1. [Flutter dowload](https://github.com/dimitrij-w/any_stuff/wiki/Install-Flutter-&-Dart#flutter-dowload)
 2. [Update your path](https://github.com/dimitrij-w/any_stuff/wiki/Install-Flutter-%26-Dart/_edit#update-your-path)
 3. [Run flutter doctor](https://github.com/dimitrij-w/any_stuff/wiki/Install-Flutter-%26-Dart/_edit#run-flutter-doctor)
 
