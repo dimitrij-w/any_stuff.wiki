@@ -23,5 +23,5 @@ https://www.youtube.com/watch?v=wFwAkfAv3Us&t=1644s&ab_channel=Programmierenlern
 
 ## Run flutter doctor
 * In Konsolle CMD **flutter doctor** ausfuhren die Befehl zeig was schon funktionier und was muss noch gemacht werden
-* eventuell Android Studio Instalieren 
+* eventuell Android Studio Installieren 
 
