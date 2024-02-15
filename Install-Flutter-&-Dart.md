@@ -6,27 +6,6 @@
 4. tools
 5. create project
 6. errors and solushen
-fdf
-d
-f
-df
-
-d
-f
-d
-f
-d
-f
-d
-f
-d
-f
-d
-f
-d
-f
-
 
 ## flutter dowload
-# 
 https://docs.flutter.dev/get-started/install
